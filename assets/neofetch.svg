@@ -7,11 +7,11 @@
 <rect x="2" y="2" width="856" height="38" rx="12" fill="url(#hd)"/><rect x="2" y="24" width="856" height="16" fill="url(#hd)"/>
 <circle cx="26" cy="21" r="6" fill="#ff2e97"/><circle cx="46" cy="21" r="6" fill="#ffd166"/><circle cx="66" cy="21" r="6" fill="#00ffa3"/>
 <text x="430" y="26" text-anchor="middle" fill="#8b949e" font-size="13">surjya@github ~ $ neofetch</text>
-<text x="30" y="100" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a0 18s linear infinite">   ____  ____  </text>
-<text x="30" y="124" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a1 18s linear infinite">  / ___||  _ \ </text>
-<text x="30" y="148" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a2 18s linear infinite">  \___ \| | | |</text>
-<text x="30" y="172" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a3 18s linear infinite">   ___) | |_| |</text>
-<text x="30" y="196" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a4 18s linear infinite"> |____/|____/ </text>
+<text x="30" y="100" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a0 18s linear infinite">   ____   ____  </text>
+<text x="30" y="124" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a1 18s linear infinite">  / ___| |  _ \ </text>
+<text x="30" y="148" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a2 18s linear infinite">  \___ \ | | | |</text>
+<text x="30" y="172" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a3 18s linear infinite">   ___)  | |_| |</text>
+<text x="30" y="196" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a4 18s linear infinite"> |____/  |____/ </text>
 <text x="30" y="220" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a5 18s linear infinite">               </text>
 <text x="30" y="244" fill="#00ffa3" font-size="17" xml:space="preserve" style="opacity:0;animation:a6 18s linear infinite">  &lt; / &gt;  dev   </text>
 <text x="290" y="100" font-size="16" xml:space="preserve" style="opacity:0;animation:i0 18s linear infinite"><tspan fill="#00ffa3" font-weight="700">surjya</tspan><tspan fill="#8b949e">@github</tspan></text>
